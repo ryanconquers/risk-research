@@ -74,7 +74,7 @@ For example:
 2. How strongly do their daily returns move together?
 3. Does Nifty's move tell us the S&P's direction? these are the questions and max data i can download for nifty a50 is 1 year from the nse
 ```
-# Conditional Probability — Chapter 2 (9 December 2026)
+# Conditional Probability (9 December 2026)
 
 ## 2.1 Importance of Thinking Conditionally
 
