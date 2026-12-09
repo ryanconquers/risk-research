@@ -68,7 +68,7 @@ For example:
 - 95% VaR uses the 5th percentile of returns.
 - 99% VaR uses the 1st percentile of returns.
 
-#Research Question
+# Research Question
 ```
 1. How did the S&P 500 and Nifty 50 compare over 5 years?
 2. How strongly do their daily returns move together?
