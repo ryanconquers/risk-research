@@ -1,4 +1,4 @@
-# Probability and Counting
+# Probability and Counting (7 december 2026)
 1. **50-50 Fallacy and Mars Paradox**
    
    I found these concepts interesting and quite relatable to the way I think. Just because something exists and something else doesn't, it doesn't mean there cannot be a third possibility. The same idea applies to the Mars Paradox. The fact that the probability is 1/2 is particularly interesting.
@@ -11,7 +11,7 @@
    
    This example was interesting because it showed that probability is not limited to dice or problems like the Birthday Paradox. We can also apply probability to grids by considering horizontal and vertical movements.
 
-# Risk Management Basics
+# Risk Management Basics (8 december 2026)
 
 ## A1. Risk Factors, Loss and VaR
 
@@ -68,7 +68,7 @@ For example:
 - 95% VaR uses the 5th percentile of returns.
 - 99% VaR uses the 1st percentile of returns.
 
-# Research Question
+# Research Question (9 december 2026)
 ```
 1. How did the S&P 500 and Nifty 50 compare over 5 years?
 2. How strongly do their daily returns move together?
